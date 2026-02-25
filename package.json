@@ -1,0 +1,27 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js",
+    "allure-report":"npx allure generate allure-results --clean && allure open",
+    "home": "npx cucumber-js features/home.feature",
+    "tag": "npx cucumber-js --tags '@login'",
+    "multipletag": "npx cucumber-js --tags '@login and not @smoke'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@playwright/test": "^1.58.2",
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "allure-commandline": "^2.36.0",
+    "allure-cucumberjs": "^3.4.5"
+  }
+}
